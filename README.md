@@ -64,7 +64,7 @@ These are local UI and interaction demos. They do not include a production backe
 
 ## Screenshots
 
-Add screenshots under `docs/screenshots/` before publishing if you want the repository to serve as a portfolio item.
+Add screenshots under `docs/screenshots/`.
 
 ## License
 
