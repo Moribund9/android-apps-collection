@@ -1,0 +1,318 @@
+<!-- activity_shopping.xml -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ShoppingActivity">
+
+    <TextView
+        android:id="@+id/textViewTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="购物车"
+        android:textSize="24sp"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"/>
+
+
+    <TableLayout
+        android:id="@+id/tableLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/textViewTitle"
+        android:layout_marginTop="16dp">
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:text="商品名称"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="单价"
+                android:textSize="18sp"/>
+
+            <EditText
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="数量"
+                android:textSize="18sp"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:text="总价"
+                android:textSize="18sp"/>
+        </TableRow>
+
+        <!-- 第一行商品 -->
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- 名称 -->
+            <TextView
+                android:id="@+id/textViewProductName1"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:hint="苹果"
+                android:layout_marginTop="8dp"/>
+
+            <!-- 单价 -->
+            <TextView
+                android:id="@+id/textViewPrice1"
+                android:layout_width="0dp"
+                android:layout_height="47dp"
+                android:layout_marginTop="8dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="50"
+                android:textSize="16sp" />
+
+            <!-- 数量 -->
+            <EditText
+                android:id="@+id/editTextQuantity1"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:hint="0"
+                android:layout_marginTop="8dp"/>
+
+            <!-- 总价 -->
+            <TextView
+                android:id="@+id/textViewTotal1"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:text="250.00"
+                android:textSize="16sp"
+                android:layout_marginTop="8dp"/>
+        </TableRow>
+
+        <!-- 第二行商品 -->
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- 名称 -->
+            <TextView
+                android:id="@+id/textViewProductName2"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:hint="香蕉"
+                android:layout_marginTop="8dp"/>
+
+            <!-- 单价 -->
+            <TextView
+                android:id="@+id/textViewPrice2"
+                android:layout_width="0dp"
+                android:layout_height="43dp"
+                android:layout_marginTop="8dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="30"
+                android:textSize="16sp" />
+
+            <!-- 数量 -->
+            <EditText
+                android:id="@+id/editTextQuantity2"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:hint="0"
+                android:layout_marginTop="8dp"/>
+
+            <!-- 总价 -->
+            <TextView
+                android:id="@+id/textViewTotal2"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:text="0.00"
+                android:textSize="16sp"
+                android:layout_marginTop="8dp"/>
+        </TableRow>
+
+        <!-- 第三行商品 -->
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- 名称 -->
+            <TextView
+                android:id="@+id/textViewProductName3"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:hint="梨子"
+                android:layout_marginTop="8dp"/>
+
+            <!-- 单价 -->
+            <TextView
+                android:id="@+id/textViewPrice3"
+                android:layout_width="0dp"
+                android:layout_height="43dp"
+                android:layout_marginTop="8dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="20"
+                android:textSize="16sp" />
+
+            <!-- 数量 -->
+            <EditText
+                android:id="@+id/editTextQuantity3"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:hint="0"
+                android:layout_marginTop="8dp"/>
+
+            <!-- 总价 -->
+            <TextView
+                android:id="@+id/textViewTotal3"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:text="0.00"
+                android:textSize="16sp"
+                android:layout_marginTop="8dp"/>
+        </TableRow>
+
+        <!-- 第四行商品 -->
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- 名称 -->
+            <TextView
+                android:id="@+id/textViewProductName4"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:hint="杨桃"
+                android:layout_marginTop="8dp"/>
+
+            <!-- 单价 -->
+            <TextView
+                android:id="@+id/textViewPrice4"
+                android:layout_width="0dp"
+                android:layout_height="41dp"
+                android:layout_marginTop="8dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="70"
+                android:textSize="16sp" />
+
+            <!-- 数量 -->
+            <EditText
+                android:id="@+id/editTextQuantity4"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:hint="0"
+                android:layout_marginTop="8dp"/>
+
+            <!-- 总价 -->
+            <TextView
+                android:id="@+id/textViewTotal4"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:text="0.00"
+                android:textSize="16sp"
+                android:layout_marginTop="8dp"/>
+        </TableRow>
+
+        <!-- 第五行商品 -->
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <!-- 名称 -->
+            <TextView
+                android:id="@+id/textViewProductName5"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:hint="桃"
+                android:layout_marginTop="8dp"/>
+
+            <!-- 单价 -->
+            <TextView
+                android:id="@+id/textViewPrice5"
+                android:layout_width="0dp"
+                android:layout_height="43dp"
+                android:layout_marginTop="8dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="50"
+                android:textSize="16sp" />
+
+            <!-- 数量 -->
+            <EditText
+                android:id="@+id/editTextQuantity5"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:hint="0"
+                android:layout_marginTop="8dp"/>
+
+            <!-- 总价 -->
+            <TextView
+                android:id="@+id/textViewTotal5"
+                android:layout_width="0dp"
+                android:layout_weight="2"
+                android:gravity="center"
+                android:text="0.00"
+                android:textSize="16sp"
+                android:layout_marginTop="8dp"/>
+        </TableRow>
+        <!-- 其他商品行可以根据需求添加 -->
+    </TableLayout>
+
+    <!-- 添加显示总价的TextView -->
+    <TextView
+        android:id="@+id/textViewGrandTotal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tableLayout"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="总价: 250.00"
+        android:textSize="18sp" />
+
+<!--    <Button-->
+<!--        android:id="@+id/buttonAddToCart"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_below="@id/tableLayout"-->
+<!--        android:layout_alignParentStart="true"-->
+<!--        android:layout_marginStart="60dp"-->
+<!--        android:layout_marginTop="23dp"-->
+<!--        android:background="@drawable/rounded_button_gray"-->
+<!--        android:text="加入购物车" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/buttonViewCart"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_below="@id/tableLayout"-->
+<!--        android:layout_alignParentEnd="true"-->
+<!--        android:layout_marginTop="23dp"-->
+<!--        android:layout_marginEnd="60dp"-->
+<!--        android:background="@drawable/rounded_button_gray"-->
+<!--        android:text="查看购物车" />-->
+
+</RelativeLayout>

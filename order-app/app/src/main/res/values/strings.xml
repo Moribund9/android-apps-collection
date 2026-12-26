@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Order</string>
+    <string name="wait_time">等待时间 %d 分钟</string>
+</resources>

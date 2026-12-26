@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="GrayRoundedButton">
+        <item name="android:background">@drawable/rounded_button_gray</item>
+        <item name="android:textColor">@android:color/white</item>
+        <!-- Add other button styles if needed -->
+    </style>
+
+</resources>

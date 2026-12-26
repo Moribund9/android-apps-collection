@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MenuActivity">
+
+    <!-- 菜品选项1 -->
+    <LinearLayout
+        android:id="@+id/layoutDish1"
+        android:layout_width="match_parent"
+        android:layout_height="86dp"
+        android:layout_marginTop="100dp"
+        android:orientation="horizontal">
+
+        <CheckBox
+            android:id="@+id/checkDish1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:focusable="false" />
+
+        <ImageView
+            android:layout_width="86dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:src="@drawable/dish1" />
+
+        <TextView
+            android:layout_width="131dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="代糖\n所需时间: 10分钟" />
+    </LinearLayout>
+
+    <!-- 菜品选项2 -->
+    <LinearLayout
+        android:id="@+id/layoutDish2"
+        android:layout_width="match_parent"
+        android:layout_height="79dp"
+        android:layout_below="@id/layoutDish1"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal">
+
+        <CheckBox
+            android:id="@+id/checkDish2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:focusable="false" />
+
+        <ImageView
+            android:id="@+id/dish2"
+            android:layout_width="88dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:src="@drawable/dish2" />
+
+        <TextView
+            android:layout_width="133dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="应急理智浓缩液\n所需时间: 15分钟" />
+    </LinearLayout>
+
+    <!-- 菜品选项3 -->
+    <LinearLayout
+        android:id="@+id/layoutDish3"
+        android:layout_width="match_parent"
+        android:layout_height="76dp"
+        android:layout_below="@id/layoutDish2"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal">
+
+        <CheckBox
+            android:id="@+id/checkDish3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:focusable="false" />
+
+        <ImageView
+            android:id="@+id/dish3"
+            android:layout_width="93dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:src="@drawable/dish3" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="至纯源石\n所需时间: 15分钟" />
+    </LinearLayout>
+
+    <!-- 菜品选项4 -->
+    <LinearLayout
+        android:id="@+id/layoutDish4"
+        android:layout_width="match_parent"
+        android:layout_height="83dp"
+        android:layout_below="@id/layoutDish3"
+        android:layout_marginTop="20dp"
+        android:orientation="horizontal">
+
+        <CheckBox
+            android:id="@+id/checkDish4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:focusable="false" />
+
+        <ImageView
+            android:id="@+id/dish4"
+            android:layout_width="93dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="10dp"
+            android:src="@drawable/dish4" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="晶体电子单元\n所需时间: 25分钟" />
+    </LinearLayout>
+
+    <!-- 确认按钮 -->
+
+    <Button
+        android:id="@+id/btnConfirm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/layoutDish4"
+        android:layout_marginTop="50dp"
+        android:text="确认" />
+
+    <!-- 取消按钮 -->
+
+    <Button
+        android:id="@+id/btnCancel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="取消"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp" />
+
+</RelativeLayout>

@@ -1,0 +1,27 @@
+# Android / Gradle
+**/build/
+**/.gradle/
+**/local.properties
+**/.externalNativeBuild/
+**/captures/
+
+# Android Studio / IntelliJ
+**/.idea/
+*.iml
+*.ipr
+*.iws
+
+# Kotlin / Java
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated APKs and bundles
+*.apk
+*.aab
+
+# Local secrets
+.env
+.env.*

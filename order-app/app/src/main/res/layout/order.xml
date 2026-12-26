@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".OrderActivity">
+
+    <Button
+        android:id="@+id/btnSelectRestaurant"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="选择饭店"
+        android:layout_centerHorizontal="true"
+        android:layout_centerVertical="true" />
+
+    <Button
+        android:id="@+id/btnSelectDish"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="选择菜品"
+        android:layout_below="@id/btnSelectRestaurant"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/txtSelectedRestaurant"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btnSelectDish"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="选择的饭店：" />
+
+    <TextView
+        android:id="@+id/txtSelectedDish"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtSelectedRestaurant"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="选择的菜品：" />
+
+    <!-- 新增的 TextView 显示所需时间 -->
+    <TextView
+        android:id="@+id/txtSelectedDishTime"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/txtSelectedDish"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="16dp"
+        android:text="所需时间：" />
+</RelativeLayout>
